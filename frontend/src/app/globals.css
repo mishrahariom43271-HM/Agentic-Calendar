@@ -1,3 +1,4 @@
+/* Unnecessary duplicate base styles (overridden by the "Bold teal agentic palette" section below)
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
@@ -176,6 +177,7 @@
       0 12px 40px -18px oklch(0.45 0.08 210 / 0.35);
   }
 }
+*/
 
 @import "tailwindcss";
 @import "tw-animate-css";
