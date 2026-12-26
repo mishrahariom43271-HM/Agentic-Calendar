@@ -1,4 +1,4 @@
-/* @import "tailwindcss";
+@import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
@@ -175,7 +175,7 @@
       0 0 0 1px oklch(0.7 0.06 195 / 0.18),
       0 12px 40px -18px oklch(0.45 0.08 210 / 0.35);
   }
-} */
+}
 
 @import "tailwindcss";
 @import "tw-animate-css";
